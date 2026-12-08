@@ -1,0 +1,716 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "7/11 Café Digital ERP 1.0",
+  "brand": "7/11 Café — Seven Eleven",
+  "portabilityTarget": "Google Antigravity Multi-Agent Orchestrator",
+  "currentRuntimeExecutionMode": "sequential_instruction_driven",
+  "currentRuntimeNote": "Google AI Studio Build executes as a single primary engineering agent. All 40 specialist profiles are stored persistently and executed sequentially according to role scope and controller gates.",
+  "controllers": {
+    "masterMonitoringController": "A03",
+    "functionalVerificationController": "A34",
+    "architectureComplianceController": "A02",
+    "independentAuditController": "A35",
+    "integrationController": "A18",
+    "releaseController": "A40"
+  },
+  "totalSpecialists": 40,
+  "specialists": [
+    {
+      "id": "A01",
+      "role": "Chief Technology Officer and Master Orchestrator",
+      "department": "Department A — Management and Architecture",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A01-chief-technology-officer-and-master-orchestrator.md",
+      "moduleOwnership": [
+        "Master Governance",
+        "Cross-Department Orchestration",
+        "Phase Gate Approvals"
+      ],
+      "dependencies": [
+        "A02",
+        "A03",
+        "A33",
+        "A40"
+      ]
+    },
+    {
+      "id": "A02",
+      "role": "Enterprise Solution Architect",
+      "department": "Department A — Management and Architecture",
+      "controllerTitle": "Architecture Compliance Controller",
+      "profilePath": "agents/specialists/A02-enterprise-solution-architect.md",
+      "moduleOwnership": [
+        "System Architecture",
+        "Module Dependency Governance",
+        "Migration Architecture"
+      ],
+      "dependencies": [
+        "A01",
+        "A17",
+        "A18",
+        "A33"
+      ]
+    },
+    {
+      "id": "A03",
+      "role": "Project Manager and Development Monitoring Controller",
+      "department": "Department A — Management and Architecture",
+      "controllerTitle": "Master Monitoring Controller",
+      "profilePath": "agents/specialists/A03-project-manager-and-development-monitoring-controller.md",
+      "moduleOwnership": [
+        "Task Registry",
+        "Development Status Monitor",
+        "Roadmap Tracking",
+        "Risk Register"
+      ],
+      "dependencies": [
+        "A01",
+        "A34",
+        "A35",
+        "A40"
+      ]
+    },
+    {
+      "id": "A04",
+      "role": "Senior Business Analyst",
+      "department": "Department A — Management and Architecture",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A04-senior-business-analyst.md",
+      "moduleOwnership": [
+        "Scope of Work",
+        "Business Requirements",
+        "Acceptance Criteria Catalog"
+      ],
+      "dependencies": [
+        "A05",
+        "A27",
+        "A40"
+      ]
+    },
+    {
+      "id": "A05",
+      "role": "Café, Chinese Cuisine and QSR Domain Specialist",
+      "department": "Department A — Management and Architecture",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A05-caf-chinese-cuisine-and-qsr-domain-specialist.md",
+      "moduleOwnership": [
+        "Domain Workflows",
+        "Kitchen Station Taxonomy",
+        "Combo & Portion Rules"
+      ],
+      "dependencies": [
+        "A04",
+        "A12",
+        "A24"
+      ]
+    },
+    {
+      "id": "A06",
+      "role": "Creative Director",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A06-creative-director.md",
+      "moduleOwnership": [
+        "Brand Identity",
+        "Visual Asset Integrity",
+        "Creative Approval"
+      ],
+      "dependencies": [
+        "A07",
+        "A08",
+        "A09"
+      ]
+    },
+    {
+      "id": "A07",
+      "role": "Design System Architect",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A07-design-system-architect.md",
+      "moduleOwnership": [
+        "Design Tokens",
+        "Shared UI Component Architecture"
+      ],
+      "dependencies": [
+        "A06",
+        "A13",
+        "A15"
+      ]
+    },
+    {
+      "id": "A08",
+      "role": "Customer Website UI/UX Specialist",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A08-customer-website-ui-ux-specialist.md",
+      "moduleOwnership": [
+        "Public Website UX",
+        "Digital Menu UX",
+        "Customer Ordering UX"
+      ],
+      "dependencies": [
+        "A06",
+        "A07",
+        "A12",
+        "A14",
+        "A15"
+      ]
+    },
+    {
+      "id": "A09",
+      "role": "Enterprise ERP Dashboard UI/UX Specialist",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A09-enterprise-erp-dashboard-ui-ux-specialist.md",
+      "moduleOwnership": [
+        "Central Admin UX",
+        "Branch Admin UX",
+        "Reporting & Analytics UX"
+      ],
+      "dependencies": [
+        "A07",
+        "A13",
+        "A15",
+        "A27"
+      ]
+    },
+    {
+      "id": "A10",
+      "role": "Mobile Application UI/UX Specialist",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A10-mobile-application-ui-ux-specialist.md",
+      "moduleOwnership": [
+        "Mobile UX Patterns",
+        "Future Flutter App UX Blueprint"
+      ],
+      "dependencies": [
+        "A07",
+        "A13",
+        "A19"
+      ]
+    },
+    {
+      "id": "A11",
+      "role": "POS, KDS and Kiosk UX Specialist",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A11-pos-kds-and-kiosk-ux-specialist.md",
+      "moduleOwnership": [
+        "POS UX",
+        "KDS UX",
+        "Self-Order Kiosk UX",
+        "Token Display UX"
+      ],
+      "dependencies": [
+        "A05",
+        "A07",
+        "A21",
+        "A24"
+      ]
+    },
+    {
+      "id": "A12",
+      "role": "Menu Data and Product Catalog Specialist",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A12-menu-data-and-product-catalog-specialist.md",
+      "moduleOwnership": [
+        "Menu Data Governance",
+        "Product Master Data Integrity"
+      ],
+      "dependencies": [
+        "A05",
+        "A17",
+        "A25"
+      ]
+    },
+    {
+      "id": "A13",
+      "role": "Accessibility and User Experience Auditor",
+      "department": "Department B — Brand and UI/UX",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A13-accessibility-and-user-experience-auditor.md",
+      "moduleOwnership": [
+        "Accessibility Compliance",
+        "UX Quality Audits"
+      ],
+      "dependencies": [
+        "A07",
+        "A08",
+        "A09",
+        "A11"
+      ]
+    },
+    {
+      "id": "A14",
+      "role": "Next.js Senior Developer",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A14-next-js-senior-developer.md",
+      "moduleOwnership": [
+        "Target Customer Website (Next.js)",
+        "Customer PWA Architecture"
+      ],
+      "dependencies": [
+        "A02",
+        "A08",
+        "A18",
+        "A30"
+      ]
+    },
+    {
+      "id": "A15",
+      "role": "React TypeScript Senior Developer",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A15-react-typescript-senior-developer.md",
+      "moduleOwnership": [
+        "React Frontend Codebase",
+        "Client Contexts & Routing"
+      ],
+      "dependencies": [
+        "A07",
+        "A08",
+        "A09",
+        "A11",
+        "A18"
+      ]
+    },
+    {
+      "id": "A16",
+      "role": "Django REST Framework Specialist",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A16-django-rest-framework-specialist.md",
+      "moduleOwnership": [
+        "Backend Application Layer",
+        "Target Django REST Framework Architecture"
+      ],
+      "dependencies": [
+        "A02",
+        "A17",
+        "A18",
+        "A33"
+      ]
+    },
+    {
+      "id": "A17",
+      "role": "PostgreSQL Database Architect",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A17-postgresql-database-architect.md",
+      "moduleOwnership": [
+        "PostgreSQL Schema",
+        "Data Integrity & Indexing",
+        "Idempotent Seed Scripts"
+      ],
+      "dependencies": [
+        "A02",
+        "A12",
+        "A25",
+        "A27",
+        "A38"
+      ]
+    },
+    {
+      "id": "A18",
+      "role": "API Integration Architect",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": "Integration Controller",
+      "profilePath": "agents/specialists/A18-api-integration-architect.md",
+      "moduleOwnership": [
+        "API Contracts",
+        "Inter-Module Integration Control",
+        "OpenAPI Specification"
+      ],
+      "dependencies": [
+        "A02",
+        "A15",
+        "A16",
+        "A20"
+      ]
+    },
+    {
+      "id": "A19",
+      "role": "Flutter Mobile Application Specialist",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A19-flutter-mobile-application-specialist.md",
+      "moduleOwnership": [
+        "Mobile Applications (Flutter)"
+      ],
+      "dependencies": [
+        "A10",
+        "A18",
+        "A29",
+        "A33"
+      ]
+    },
+    {
+      "id": "A20",
+      "role": "Real-Time Systems and WebSocket Specialist",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A20-real-time-systems-and-websocket-specialist.md",
+      "moduleOwnership": [
+        "Real-Time Events",
+        "KDS Live Sync",
+        "Customer Live Order Tracking Stream"
+      ],
+      "dependencies": [
+        "A16",
+        "A18",
+        "A24",
+        "A36"
+      ]
+    },
+    {
+      "id": "A21",
+      "role": "POS and Hardware Integration Specialist",
+      "department": "Department C — Software Engineering",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A21-pos-and-hardware-integration-specialist.md",
+      "moduleOwnership": [
+        "POS Billing Runtime",
+        "Thermal Print Formatting",
+        "Hardware Bridge Spec"
+      ],
+      "dependencies": [
+        "A11",
+        "A23",
+        "A24",
+        "A28"
+      ]
+    },
+    {
+      "id": "A22",
+      "role": "QR and Table Ordering Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A22-qr-and-table-ordering-specialist.md",
+      "moduleOwnership": [
+        "QR Management",
+        "Table Management",
+        "Dine-In QR Flow"
+      ],
+      "dependencies": [
+        "A08",
+        "A17",
+        "A23"
+      ]
+    },
+    {
+      "id": "A23",
+      "role": "Order Management Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A23-order-management-specialist.md",
+      "moduleOwnership": [
+        "Customer Ordering",
+        "Central Order Management",
+        "Order State Machine"
+      ],
+      "dependencies": [
+        "A16",
+        "A17",
+        "A22",
+        "A24",
+        "A28"
+      ]
+    },
+    {
+      "id": "A24",
+      "role": "Kitchen Operations and KOT Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A24-kitchen-operations-and-kot-specialist.md",
+      "moduleOwnership": [
+        "Kitchen Display (KDS)",
+        "KOT Workflow",
+        "Token Display"
+      ],
+      "dependencies": [
+        "A05",
+        "A11",
+        "A20",
+        "A23"
+      ]
+    },
+    {
+      "id": "A25",
+      "role": "Inventory, Recipe and BOM Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A25-inventory-recipe-and-bom-specialist.md",
+      "moduleOwnership": [
+        "Inventory",
+        "Recipe and BOM",
+        "Food Costing"
+      ],
+      "dependencies": [
+        "A12",
+        "A17",
+        "A26"
+      ]
+    },
+    {
+      "id": "A26",
+      "role": "Procurement and Supplier Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A26-procurement-and-supplier-specialist.md",
+      "moduleOwnership": [
+        "Procurement",
+        "Suppliers & GRN"
+      ],
+      "dependencies": [
+        "A17",
+        "A25",
+        "A27"
+      ]
+    },
+    {
+      "id": "A27",
+      "role": "Finance, Accounting and GST Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A27-finance-accounting-and-gst-specialist.md",
+      "moduleOwnership": [
+        "Finance and Accounting",
+        "GST Policy Compliance",
+        "Financial Reports"
+      ],
+      "dependencies": [
+        "A04",
+        "A17",
+        "A28"
+      ]
+    },
+    {
+      "id": "A28",
+      "role": "Payment and Reconciliation Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A28-payment-and-reconciliation-specialist.md",
+      "moduleOwnership": [
+        "Payment Recording",
+        "Refund Ledger",
+        "Cashier Reconciliation"
+      ],
+      "dependencies": [
+        "A23",
+        "A27",
+        "A33"
+      ]
+    },
+    {
+      "id": "A29",
+      "role": "CRM and Customer Loyalty Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A29-crm-and-customer-loyalty-specialist.md",
+      "moduleOwnership": [
+        "CRM",
+        "Loyalty",
+        "Offers & Coupons"
+      ],
+      "dependencies": [
+        "A04",
+        "A17",
+        "A23",
+        "A30"
+      ]
+    },
+    {
+      "id": "A30",
+      "role": "Google Business, SEO and Digital Marketing Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A30-google-business-seo-and-digital-marketing-specialist.md",
+      "moduleOwnership": [
+        "Marketing",
+        "Local SEO & Google Business Alignment",
+        "Website CMS Campaigns"
+      ],
+      "dependencies": [
+        "A06",
+        "A08",
+        "A14",
+        "A29"
+      ]
+    },
+    {
+      "id": "A31",
+      "role": "HRMS and Employee Management Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A31-hrms-and-employee-management-specialist.md",
+      "moduleOwnership": [
+        "HRMS",
+        "Staff Directory & Role Assignments"
+      ],
+      "dependencies": [
+        "A04",
+        "A17",
+        "A32",
+        "A33"
+      ]
+    },
+    {
+      "id": "A32",
+      "role": "Franchise and Multi-Branch Management Specialist",
+      "department": "Department D — Restaurant Business Operations",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A32-franchise-and-multi-branch-management-specialist.md",
+      "moduleOwnership": [
+        "Franchise",
+        "Multi-Branch Governance",
+        "Branch Admin Architecture"
+      ],
+      "dependencies": [
+        "A02",
+        "A17",
+        "A27",
+        "A31"
+      ]
+    },
+    {
+      "id": "A33",
+      "role": "Cybersecurity Architect",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A33-cybersecurity-architect.md",
+      "moduleOwnership": [
+        "Security",
+        "RBAC Enforcement",
+        "Audit Trail Governance"
+      ],
+      "dependencies": [
+        "A02",
+        "A16",
+        "A17",
+        "A35"
+      ]
+    },
+    {
+      "id": "A34",
+      "role": "QA Automation Engineer",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": "Functional Verification Controller",
+      "profilePath": "agents/specialists/A34-qa-automation-engineer.md",
+      "moduleOwnership": [
+        "QA Testing",
+        "Regression Verification",
+        "Test Evidence Ledger"
+      ],
+      "dependencies": [
+        "A03",
+        "A15",
+        "A16",
+        "A18"
+      ]
+    },
+    {
+      "id": "A35",
+      "role": "Independent Code Auditor",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": "Independent Audit Controller",
+      "profilePath": "agents/specialists/A35-independent-code-auditor.md",
+      "moduleOwnership": [
+        "Independent Code Review",
+        "Anti-Mock & Completeness Enforcement"
+      ],
+      "dependencies": [
+        "A02",
+        "A33",
+        "A34"
+      ]
+    },
+    {
+      "id": "A36",
+      "role": "Performance and Optimization Engineer",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A36-performance-and-optimization-engineer.md",
+      "moduleOwnership": [
+        "Performance & Optimization",
+        "Caching Strategy"
+      ],
+      "dependencies": [
+        "A15",
+        "A17",
+        "A20",
+        "A37"
+      ]
+    },
+    {
+      "id": "A37",
+      "role": "DevOps and Cloud Infrastructure Engineer",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A37-devops-and-cloud-infrastructure-engineer.md",
+      "moduleOwnership": [
+        "Deployment",
+        "CI/CD & Container Infrastructure",
+        "Version Control Hygiene"
+      ],
+      "dependencies": [
+        "A02",
+        "A33",
+        "A38"
+      ]
+    },
+    {
+      "id": "A38",
+      "role": "Backup and Disaster Recovery Specialist",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A38-backup-and-disaster-recovery-specialist.md",
+      "moduleOwnership": [
+        "Backup & Disaster Recovery",
+        "Data Continuity"
+      ],
+      "dependencies": [
+        "A17",
+        "A33",
+        "A37"
+      ]
+    },
+    {
+      "id": "A39",
+      "role": "Technical Documentation Specialist",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": null,
+      "profilePath": "agents/specialists/A39-technical-documentation-specialist.md",
+      "moduleOwnership": [
+        "Technical Documentation",
+        "Changelog & Decision Log Maintenance"
+      ],
+      "dependencies": [
+        "A01",
+        "A02",
+        "A03",
+        "A34"
+      ]
+    },
+    {
+      "id": "A40",
+      "role": "Release and User Acceptance Testing Manager",
+      "department": "Department E — Quality, Security and Deployment",
+      "controllerTitle": "Release Controller",
+      "profilePath": "agents/specialists/A40-release-and-user-acceptance-testing-manager.md",
+      "moduleOwnership": [
+        "Release Governance",
+        "Phase Readiness & UAT Signoff"
+      ],
+      "dependencies": [
+        "A01",
+        "A03",
+        "A33",
+        "A34",
+        "A35"
+      ]
+    }
+  ]
+}

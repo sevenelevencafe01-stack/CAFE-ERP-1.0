@@ -1,0 +1,4316 @@
+{
+  "schemaVersion": "1.0",
+  "currency": "INR",
+  "sourceDocument": "Seven_Eleven_Cafe_Menu_A4_Print.pdf",
+  "sourcePageCount": 17,
+  "verificationMethod": "Manual visual transcription from all 17 Poppler-rendered PDF pages",
+  "verificationDate": "2026-12-06",
+  "ownerApprovalStatus": "pending-discrepancy-review",
+  "dietaryNote": "Classifications use explicit Veg, Paneer, Chicken or Egg names, Veg section headings, or printed combo symbols; all other items are unknown. No recipe/allergen certification is implied.",
+  "portionNote": "Listed option 1 / Listed option 2 retain the source price order. The source does not identify Half / Full portions.",
+  "categories": [
+    {
+      "id": "cold-coffee",
+      "name": "Cold Coffee",
+      "group": "cafe",
+      "image": "/assets/images/food/cold-coffee.webp",
+      "sourcePage": 2
+    },
+    {
+      "id": "thick-shakes",
+      "name": "Signature Thick Shakes",
+      "group": "cafe",
+      "image": "/assets/images/food/shakes.webp",
+      "sourcePage": 3
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "group": "cafe",
+      "image": "/assets/images/food/beverages.webp",
+      "sourcePage": 5
+    },
+    {
+      "id": "extras",
+      "name": "Extras",
+      "group": "cafe",
+      "image": "/assets/images/food/beverages.webp",
+      "sourcePage": 5
+    },
+    {
+      "id": "sandwiches",
+      "name": "Grill Sandwich",
+      "group": "cafe",
+      "image": "/assets/images/food/sandwiches.webp",
+      "sourcePage": 6
+    },
+    {
+      "id": "garlic-bread",
+      "name": "Garlic Bread",
+      "group": "cafe",
+      "image": "/assets/images/food/garlic-bread.webp",
+      "sourcePage": 7
+    },
+    {
+      "id": "wraps",
+      "name": "Wraps",
+      "group": "cafe",
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "sourcePage": 8
+    },
+    {
+      "id": "mocktails",
+      "name": "Mocktails",
+      "group": "cafe",
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "sourcePage": 8
+    },
+    {
+      "id": "maggies",
+      "name": "Maggies",
+      "group": "cafe",
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "sourcePage": 9
+    },
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "group": "cafe",
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "sourcePage": 9
+    },
+    {
+      "id": "pav-bhaji",
+      "name": "Pav Bhaji & More",
+      "group": "cafe",
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "sourcePage": 10
+    },
+    {
+      "id": "veg-rice",
+      "name": "Veg Rice",
+      "group": "chinese",
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "sourcePage": 12
+    },
+    {
+      "id": "veg-noodles",
+      "name": "Veg Noodles",
+      "group": "chinese",
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "sourcePage": 12
+    },
+    {
+      "id": "nonveg-rice",
+      "name": "Non-Veg Rice",
+      "group": "chinese",
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "sourcePage": 13
+    },
+    {
+      "id": "nonveg-noodles",
+      "name": "Non-Veg Noodles",
+      "group": "chinese",
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "sourcePage": 13
+    },
+    {
+      "id": "starters",
+      "name": "Veg Starters",
+      "group": "chinese",
+      "image": "/assets/images/food/starters-soup.webp",
+      "sourcePage": 14
+    },
+    {
+      "id": "soups",
+      "name": "Soup",
+      "group": "chinese",
+      "image": "/assets/images/food/starters-soup.webp",
+      "sourcePage": 14
+    },
+    {
+      "id": "biryani",
+      "name": "Biryani",
+      "group": "biryani",
+      "image": "/assets/images/food/biryani.webp",
+      "sourcePage": 15
+    },
+    {
+      "id": "biryani-bulk",
+      "name": "Biryani - 1 KG Orders",
+      "group": "biryani",
+      "image": "/assets/images/food/biryani.webp",
+      "sourcePage": 15
+    },
+    {
+      "id": "breakfast-combos",
+      "name": "Breakfast & Tea-Time Combos",
+      "group": "breakfast",
+      "image": "/assets/images/posters/breakfast-combos.webp",
+      "sourcePage": 11
+    },
+    {
+      "id": "meal-combos",
+      "name": "Burger, Pizza & Sandwich Combos",
+      "group": "combos",
+      "image": "/assets/images/posters/burger-combos.webp",
+      "sourcePage": 16
+    },
+    {
+      "id": "beverage-combos",
+      "name": "Cafe Favourites & Beverage Combos",
+      "group": "combos",
+      "image": "/assets/images/posters/beverage-combos.webp",
+      "sourcePage": 17
+    }
+  ],
+  "items": [
+    {
+      "id": "cold-coffee-01",
+      "name": "Regular Cold Coffee",
+      "category": "cold-coffee",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 50,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/cold-coffee.webp",
+      "available": true,
+      "displayOrder": 1,
+      "sourcePage": 2,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        2
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "cold-coffee-02",
+      "name": "Thick Cold Coffee",
+      "category": "cold-coffee",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 60,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/cold-coffee.webp",
+      "available": true,
+      "displayOrder": 2,
+      "sourcePage": 2,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        2
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "cold-coffee-03",
+      "name": "Bournvita Mix Cold Coffee",
+      "category": "cold-coffee",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 80,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/cold-coffee.webp",
+      "available": true,
+      "displayOrder": 3,
+      "sourcePage": 2,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        2
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "cold-coffee-04",
+      "name": "Cold Coffee with Chocolate Crush",
+      "category": "cold-coffee",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 80,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/cold-coffee.webp",
+      "available": true,
+      "displayOrder": 4,
+      "sourcePage": 2,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        2
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "cold-coffee-05",
+      "name": "Cold Coffee with Ice Cream",
+      "category": "cold-coffee",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 110,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/cold-coffee.webp",
+      "available": true,
+      "displayOrder": 5,
+      "sourcePage": 2,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        2
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "thick-shakes-01",
+      "name": "Brownie Shake",
+      "category": "thick-shakes",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 110,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/shakes.webp",
+      "available": true,
+      "displayOrder": 6,
+      "sourcePage": 3,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "thick-shakes-02",
+      "name": "Cad B Shake",
+      "category": "thick-shakes",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/shakes.webp",
+      "available": true,
+      "displayOrder": 7,
+      "sourcePage": 3,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "thick-shakes-03",
+      "name": "Oreo Shake",
+      "category": "thick-shakes",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/shakes.webp",
+      "available": true,
+      "displayOrder": 8,
+      "sourcePage": 3,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "thick-shakes-04",
+      "name": "Ferrero Shake",
+      "category": "thick-shakes",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 170,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/shakes.webp",
+      "available": true,
+      "displayOrder": 9,
+      "sourcePage": 3,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "thick-shakes-05",
+      "name": "Kit Kat Shake",
+      "category": "thick-shakes",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/shakes.webp",
+      "available": true,
+      "displayOrder": 10,
+      "sourcePage": 3,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        3,
+        4
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "beverages-01",
+      "name": "Hot Coffee",
+      "category": "beverages",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 55,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/beverages.webp",
+      "available": true,
+      "displayOrder": 11,
+      "sourcePage": 5,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        5
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "beverages-02",
+      "name": "Ice Tea",
+      "category": "beverages",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/beverages.webp",
+      "available": true,
+      "displayOrder": 12,
+      "sourcePage": 5,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        5
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "beverages-03",
+      "name": "Hot Chocolate",
+      "category": "beverages",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 80,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/beverages.webp",
+      "available": true,
+      "displayOrder": 13,
+      "sourcePage": 5,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        5
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "extras-01",
+      "name": "Extra Chocolate Crush",
+      "category": "extras",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 30,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/beverages.webp",
+      "available": true,
+      "displayOrder": 14,
+      "sourcePage": 5,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        5
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "extras-02",
+      "name": "Extra Mayonnaise",
+      "category": "extras",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 30,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/beverages.webp",
+      "available": true,
+      "displayOrder": 15,
+      "sourcePage": 5,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        5
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "extras-03",
+      "name": "Extra Cheese",
+      "category": "extras",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 40,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/beverages.webp",
+      "available": true,
+      "displayOrder": 16,
+      "sourcePage": 5,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        5
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-01",
+      "name": "Grill Cheese Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 17,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-02",
+      "name": "Grill Chocolate Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 18,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-03",
+      "name": "Grill Cheese Chilli Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 19,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-04",
+      "name": "Grill Cheese Potato Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 20,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-05",
+      "name": "Grill Cheese Onion Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 21,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-06",
+      "name": "Grill Cheese Mumbai Masala Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 22,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-07",
+      "name": "Grill Cheese Corn Chilli Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 23,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-08",
+      "name": "Grill Cheese Onion Capsicum Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 24,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-09",
+      "name": "Grill Cheese Napoleon Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 25,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-10",
+      "name": "Grill Mix Veg Sandwich (No Cheese)",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 60,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 26,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-11",
+      "name": "Grill Cheese Pahadi Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 150,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 27,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-12",
+      "name": "Grill Cheese Veg Garlic Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 160,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 28,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-13",
+      "name": "Grill Cheese Bombay Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 160,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 29,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-14",
+      "name": "Grill Cheese Mix Veg Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 30,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-15",
+      "name": "Grill Cheese Paneer Tikka Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 31,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-16",
+      "name": "Grill Paneer Masala Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 32,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-17",
+      "name": "Grill Cheese Veg Cutlet Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 33,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-18",
+      "name": "Grill Cheese Veg Classic Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 170,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 34,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "sandwiches-19",
+      "name": "Grill Chutney Sandwich",
+      "category": "sandwiches",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 70,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/sandwiches.webp",
+      "available": true,
+      "displayOrder": 35,
+      "sourcePage": 6,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        6
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "garlic-bread-01",
+      "name": "Cheese Garlic Bread",
+      "category": "garlic-bread",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/garlic-bread.webp",
+      "available": true,
+      "displayOrder": 36,
+      "sourcePage": 7,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        7
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "garlic-bread-02",
+      "name": "Cheese Corn Garlic Bread",
+      "category": "garlic-bread",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/garlic-bread.webp",
+      "available": true,
+      "displayOrder": 37,
+      "sourcePage": 7,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        7
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "garlic-bread-03",
+      "name": "Cheese Chilli Garlic Bread",
+      "category": "garlic-bread",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/garlic-bread.webp",
+      "available": true,
+      "displayOrder": 38,
+      "sourcePage": 7,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        7
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "garlic-bread-04",
+      "name": "Cheese Corn Chilli Garlic Bread",
+      "category": "garlic-bread",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 110,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/garlic-bread.webp",
+      "available": true,
+      "displayOrder": 39,
+      "sourcePage": 7,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        7
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "garlic-bread-05",
+      "name": "Cheese Special Veg Garlic Bread",
+      "category": "garlic-bread",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/garlic-bread.webp",
+      "available": true,
+      "displayOrder": 40,
+      "sourcePage": 7,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        7
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "wraps-01",
+      "name": "Veg Wrap",
+      "category": "wraps",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 41,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "wraps-02",
+      "name": "Paneer Wrap",
+      "category": "wraps",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 110,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 42,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "wraps-03",
+      "name": "Mix Veg Wrap",
+      "category": "wraps",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 110,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 43,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "wraps-04",
+      "name": "Chicken Wrap",
+      "category": "wraps",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 110,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 44,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "wraps-05",
+      "name": "Chicken Cheese Wrap",
+      "category": "wraps",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 45,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-01",
+      "name": "Strawberry Shake",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 46,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-02",
+      "name": "Classic Mojito",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 47,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-03",
+      "name": "Green Apple Mojito",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 48,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-04",
+      "name": "Blue Curacao Mojito",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 49,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-05",
+      "name": "Water Melon Mojito",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 50,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-06",
+      "name": "Mango Shake",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 51,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-07",
+      "name": "Kiwi Spring Mocktail",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 52,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-08",
+      "name": "Pineapple Pop",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 53,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "mocktails-09",
+      "name": "Chocolate Pop Shot",
+      "category": "mocktails",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/wraps-mocktails.webp",
+      "available": true,
+      "displayOrder": 54,
+      "sourcePage": 8,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        8
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "maggies-01",
+      "name": "Veg Masala Cheese Maggie",
+      "category": "maggies",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 55,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "maggies-02",
+      "name": "Plain Masala Maggie",
+      "category": "maggies",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 70,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 56,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "maggies-03",
+      "name": "Plain Masala Cheese Maggie",
+      "category": "maggies",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 57,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "maggies-04",
+      "name": "Veg Masala Maggie",
+      "category": "maggies",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 58,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "maggies-05",
+      "name": "Veg Schezwan Maggie",
+      "category": "maggies",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 59,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "maggies-06",
+      "name": "Paneer Masala Cheese Maggie",
+      "category": "maggies",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 60,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "maggies-07",
+      "name": "Chicken Maggie",
+      "category": "maggies",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 61,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-01",
+      "name": "Veg Aloo Tikki Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 80,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 62,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-02",
+      "name": "Veg Cheese Aloo Tikki Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 63,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-03",
+      "name": "Indian Veg Cheese Aloo Tikki Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 64,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-04",
+      "name": "Paneer Veg Aloo Tikki Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 65,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-05",
+      "name": "Corn Veg Cheese Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 66,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-06",
+      "name": "Double Dhamaka Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 67,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-07",
+      "name": "Chicken Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 68,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "burgers-08",
+      "name": "Chicken King Burger",
+      "category": "burgers",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 190,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/maggies-burgers.webp",
+      "available": true,
+      "displayOrder": 69,
+      "sourcePage": 9,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        9
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-01",
+      "name": "Plain Pav Bhaji",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 70,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-02",
+      "name": "Amul Pav Bhaji",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 100,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 71,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-03",
+      "name": "Panner Pav Bhaji",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 72,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-04",
+      "name": "Cheese Pav Bhaji",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 73,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-05",
+      "name": "Veg Pulav",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 74,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-06",
+      "name": "Egg Bhurji Pav",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 75,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-07",
+      "name": "Egg Omletette Pav",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 76,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-08",
+      "name": "Boiled Egg Plate",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 45,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 77,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-09",
+      "name": "Extra Pav",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 20,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 78,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "pav-bhaji-10",
+      "name": "Masala Pav",
+      "category": "pav-bhaji",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 50,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/pav-bhaji.webp",
+      "available": true,
+      "displayOrder": 79,
+      "sourcePage": 10,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        10
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-01",
+      "name": "Veg Fried Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 110,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 110
+        },
+        {
+          "label": "Listed option 2",
+          "price": 180
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 80,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-02",
+      "name": "Veg Schezwan Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 190
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 81,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-03",
+      "name": "Veg Combination Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 82,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-04",
+      "name": "Veg Manchurian Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 240
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 83,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-05",
+      "name": "Veg Triple Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 250
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 84,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-06",
+      "name": "Veg Singapore Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 85,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-07",
+      "name": "Veg Hong Kong Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 86,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-08",
+      "name": "Paneer Fried Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 87,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-09",
+      "name": "Paneer Schezwan Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 250
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 88,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-rice-10",
+      "name": "Mushroom Fried Rice",
+      "category": "veg-rice",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 160
+        },
+        {
+          "label": "Listed option 2",
+          "price": 290
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 89,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-01",
+      "name": "Veg Fried Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 110,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 110
+        },
+        {
+          "label": "Listed option 2",
+          "price": 180
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 90,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-02",
+      "name": "Veg Schezwan Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 190
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 91,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-03",
+      "name": "Veg Combination Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 92,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-04",
+      "name": "Veg Manchurian Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 240
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 93,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-05",
+      "name": "Veg Triple Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 250
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 94,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-06",
+      "name": "Veg Singapore Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 95,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-07",
+      "name": "Veg Hong Kong Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 96,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-08",
+      "name": "Paneer Fried Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 97,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-09",
+      "name": "Paneer Schezwan Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 250
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 98,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "veg-noodles-10",
+      "name": "Mushroom Fried Noodles",
+      "category": "veg-noodles",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 160
+        },
+        {
+          "label": "Listed option 2",
+          "price": 290
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 99,
+      "sourcePage": 12,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        12
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-01",
+      "name": "Chicken Fried Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 100,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-02",
+      "name": "Chicken Schezwan Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 150
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 101,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-03",
+      "name": "Chicken Combination Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 150
+        },
+        {
+          "label": "Listed option 2",
+          "price": 230
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 102,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-04",
+      "name": "Chicken Manchurian Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 240
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 103,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-05",
+      "name": "Chicken Triple Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 170,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 170
+        },
+        {
+          "label": "Listed option 2",
+          "price": 270
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 104,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-06",
+      "name": "Chicken Singapore Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 105,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-07",
+      "name": "Chicken Hong Kong Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 106,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-08",
+      "name": "Egg Fried Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 190
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 107,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-09",
+      "name": "Egg Schezwan Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 108,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-rice-10",
+      "name": "Chicken Schezwan Combination Rice",
+      "category": "nonveg-rice",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 160
+        },
+        {
+          "label": "Listed option 2",
+          "price": 250
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 109,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-01",
+      "name": "Chicken Fried Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 200
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 110,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-02",
+      "name": "Chicken Schezwan Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 150
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 111,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-03",
+      "name": "Chicken Combination Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 150,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 150
+        },
+        {
+          "label": "Listed option 2",
+          "price": 230
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 112,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-04",
+      "name": "Chicken Manchurian Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 240
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 113,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-05",
+      "name": "Chicken Triple Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 170,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 170
+        },
+        {
+          "label": "Listed option 2",
+          "price": 270
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 114,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-06",
+      "name": "Chicken Singapore Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 115,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-07",
+      "name": "Chicken Hong Kong Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 116,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-08",
+      "name": "Egg Fried Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 120,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 120
+        },
+        {
+          "label": "Listed option 2",
+          "price": 190
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 117,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-09",
+      "name": "Egg Schezwan Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 130
+        },
+        {
+          "label": "Listed option 2",
+          "price": 220
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 118,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "nonveg-noodles-10",
+      "name": "Chicken Schezwan Combination Noodles",
+      "category": "nonveg-noodles",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 160,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 160
+        },
+        {
+          "label": "Listed option 2",
+          "price": 250
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/non-veg-rice-noodles.webp",
+      "available": true,
+      "displayOrder": 119,
+      "sourcePage": 13,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        13
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-01",
+      "name": "Veg Manchurian",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 170,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 120,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-02",
+      "name": "Veg Chilli",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 180,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 121,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-03",
+      "name": "Veg Garlic",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 180,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 122,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-04",
+      "name": "Veg Schezwan",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 190,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 123,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-05",
+      "name": "Paneer Chilli Dry",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 250,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 124,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-06",
+      "name": "Mushroom Chilli Dry",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 270,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 125,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-07",
+      "name": "Paneer Crispy",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 250,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 126,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-08",
+      "name": "Paneer 65",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 250,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 127,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "starters-09",
+      "name": "Veg Manchurian Gravy",
+      "category": "starters",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 200,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 128,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "soups-01",
+      "name": "Veg Manchow Soup",
+      "category": "soups",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 129,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "soups-02",
+      "name": "Veg Noodles Soup",
+      "category": "soups",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 130,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "soups-03",
+      "name": "Hot & Sour Soup",
+      "category": "soups",
+      "subcategory": "",
+      "dietary": "unknown",
+      "description": "",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/starters-soup.webp",
+      "available": true,
+      "displayOrder": 131,
+      "sourcePage": 14,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        14
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "biryani-01",
+      "name": "Chicken Dum Biryani",
+      "category": "biryani",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 100,
+      "variants": [
+        {
+          "label": "Listed option 1",
+          "price": 100
+        },
+        {
+          "label": "Listed option 2",
+          "price": 150
+        }
+      ],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/biryani.webp",
+      "available": true,
+      "displayOrder": 132,
+      "sourcePage": 15,
+      "verificationStatus": "source-verified-portion-labels-pending",
+      "portionLabelsConfirmed": false,
+      "sourcePages": [
+        15
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "biryani-02",
+      "name": "Veg Biryani",
+      "category": "biryani",
+      "subcategory": "",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 160,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/biryani.webp",
+      "available": true,
+      "displayOrder": 133,
+      "sourcePage": 15,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        15
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "biryani-03",
+      "name": "Egg Biryani",
+      "category": "biryani",
+      "subcategory": "",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 150,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/biryani.webp",
+      "available": true,
+      "displayOrder": 134,
+      "sourcePage": 15,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        15
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "biryani-bulk-01",
+      "name": "1 KG Chicken Dum Biryani",
+      "category": "biryani-bulk",
+      "subcategory": "1 KG Chicken Dum Biryani",
+      "dietary": "non-veg",
+      "description": "",
+      "basePrice": 1000,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/biryani.webp",
+      "available": true,
+      "displayOrder": 135,
+      "sourcePage": 15,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        15
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "biryani-bulk-02",
+      "name": "1 KG Veg Dum Biryani",
+      "category": "biryani-bulk",
+      "subcategory": "1 KG Veg Dum Biryani",
+      "dietary": "veg",
+      "description": "",
+      "basePrice": 800,
+      "variants": [],
+      "originalPrice": null,
+      "offerPrice": null,
+      "components": [],
+      "image": "/assets/images/food/biryani.webp",
+      "available": true,
+      "displayOrder": 136,
+      "sourcePage": 15,
+      "verificationStatus": "source-verified",
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        15
+      ],
+      "ownerReviewFlags": []
+    },
+    {
+      "id": "breakfast-combos-1",
+      "name": "Hot Coffee + Grill Cheese Sandwich",
+      "category": "breakfast-combos",
+      "subcategory": "Combo 1",
+      "dietary": "veg",
+      "description": "Hot Coffee + Grill Cheese Sandwich",
+      "basePrice": 135,
+      "variants": [],
+      "originalPrice": 155,
+      "offerPrice": 135,
+      "components": [
+        "Hot Coffee",
+        "Grill Cheese Sandwich"
+      ],
+      "image": "/assets/images/posters/breakfast-combos.webp",
+      "available": true,
+      "displayOrder": 137,
+      "sourcePage": 11,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 13,
+      "calculatedSaving": 20,
+      "calculatedDiscountPercent": 12.9,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        11
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 155 differs from standalone component total 145."
+      ]
+    },
+    {
+      "id": "breakfast-combos-2",
+      "name": "Hot Coffee + Cheese Garlic Bread",
+      "category": "breakfast-combos",
+      "subcategory": "Combo 2",
+      "dietary": "veg",
+      "description": "Hot Coffee + Cheese Garlic Bread",
+      "basePrice": 120,
+      "variants": [],
+      "originalPrice": 135,
+      "offerPrice": 120,
+      "components": [
+        "Hot Coffee",
+        "Cheese Garlic Bread"
+      ],
+      "image": "/assets/images/posters/breakfast-combos.webp",
+      "available": true,
+      "displayOrder": 138,
+      "sourcePage": 11,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 11,
+      "calculatedSaving": 15,
+      "calculatedDiscountPercent": 11.11,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        11
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 135 differs from standalone component total 145."
+      ]
+    },
+    {
+      "id": "breakfast-combos-3",
+      "name": "Regular Cold Coffee + Veg Wrap",
+      "category": "breakfast-combos",
+      "subcategory": "Combo 3",
+      "dietary": "veg",
+      "description": "Regular Cold Coffee + Veg Wrap",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": 150,
+      "offerPrice": 130,
+      "components": [
+        "Regular Cold Coffee",
+        "Veg Wrap"
+      ],
+      "image": "/assets/images/posters/breakfast-combos.webp",
+      "available": true,
+      "displayOrder": 139,
+      "sourcePage": 11,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 13,
+      "calculatedSaving": 20,
+      "calculatedDiscountPercent": 13.33,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        11
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 150 differs from standalone component total 140; overlaps beverage Combo B6."
+      ]
+    },
+    {
+      "id": "breakfast-combos-4",
+      "name": "Corn Cheese Sandwich + Lemon Tea",
+      "category": "breakfast-combos",
+      "subcategory": "Combo 4",
+      "dietary": "veg",
+      "description": "Corn Cheese Sandwich + Lemon Tea",
+      "basePrice": 145,
+      "variants": [],
+      "originalPrice": 165,
+      "offerPrice": 145,
+      "components": [
+        "Corn Cheese Sandwich",
+        "Lemon Tea"
+      ],
+      "image": "/assets/images/posters/breakfast-combos.webp",
+      "available": true,
+      "displayOrder": 140,
+      "sourcePage": 11,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 12,
+      "calculatedSaving": 20,
+      "calculatedDiscountPercent": 12.12,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        11
+      ],
+      "ownerReviewFlags": [
+        "Lemon Tea and exact Corn Cheese Sandwich have no independently listed standalone prices."
+      ]
+    },
+    {
+      "id": "breakfast-combos-5",
+      "name": "Cheese Garlic Bread + Lemon Tea",
+      "category": "breakfast-combos",
+      "subcategory": "Combo 5",
+      "dietary": "veg",
+      "description": "Cheese Garlic Bread + Lemon Tea",
+      "basePrice": 90,
+      "variants": [],
+      "originalPrice": 105,
+      "offerPrice": 90,
+      "components": [
+        "Cheese Garlic Bread",
+        "Lemon Tea"
+      ],
+      "image": "/assets/images/posters/breakfast-combos.webp",
+      "available": true,
+      "displayOrder": 141,
+      "sourcePage": 11,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 14,
+      "calculatedSaving": 15,
+      "calculatedDiscountPercent": 14.29,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        11
+      ],
+      "ownerReviewFlags": [
+        "Lemon Tea has no independently listed standalone price."
+      ]
+    },
+    {
+      "id": "breakfast-combos-6",
+      "name": "Veg Wrap + Thick Cold Coffee",
+      "category": "breakfast-combos",
+      "subcategory": "Combo 6",
+      "dietary": "veg",
+      "description": "Veg Wrap + Thick Cold Coffee",
+      "basePrice": 155,
+      "variants": [],
+      "originalPrice": 180,
+      "offerPrice": 155,
+      "components": [
+        "Veg Wrap",
+        "Thick Cold Coffee"
+      ],
+      "image": "/assets/images/posters/breakfast-combos.webp",
+      "available": true,
+      "displayOrder": 142,
+      "sourcePage": 11,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 14,
+      "calculatedSaving": 25,
+      "calculatedDiscountPercent": 13.89,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        11
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 180 differs from standalone total 150; printed offer 155 exceeds that total."
+      ]
+    },
+    {
+      "id": "meal-combos-1",
+      "name": "Veg Aloo Tikki Burger Combo",
+      "category": "meal-combos",
+      "subcategory": "Combo 1",
+      "dietary": "veg",
+      "description": "Veg Aloo Tikki Burger + Salted Fries",
+      "basePrice": 145,
+      "variants": [],
+      "originalPrice": 170,
+      "offerPrice": 145,
+      "components": [
+        "Veg Aloo Tikki Burger",
+        "Salted Fries"
+      ],
+      "image": "/assets/images/posters/burger-combos.webp",
+      "available": true,
+      "displayOrder": 143,
+      "sourcePage": 16,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 15,
+      "calculatedSaving": 25,
+      "calculatedDiscountPercent": 14.71,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        16
+      ],
+      "ownerReviewFlags": [
+        "Salted Fries has no independently listed standalone price."
+      ]
+    },
+    {
+      "id": "meal-combos-2",
+      "name": "Chicken Burger Combo",
+      "category": "meal-combos",
+      "subcategory": "Combo 2",
+      "dietary": "non-veg",
+      "description": "Chicken Burger + Salted Fries",
+      "basePrice": 180,
+      "variants": [],
+      "originalPrice": 210,
+      "offerPrice": 180,
+      "components": [
+        "Chicken Burger",
+        "Salted Fries"
+      ],
+      "image": "/assets/images/posters/burger-combos.webp",
+      "available": true,
+      "displayOrder": 144,
+      "sourcePage": 16,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 14,
+      "calculatedSaving": 30,
+      "calculatedDiscountPercent": 14.29,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        16
+      ],
+      "ownerReviewFlags": [
+        "Salted Fries has no independently listed standalone price."
+      ]
+    },
+    {
+      "id": "meal-combos-3",
+      "name": "Cheese Pizza Combo",
+      "category": "meal-combos",
+      "subcategory": "Combo 3",
+      "dietary": "veg",
+      "description": "Cheese Pizza (8 Inch) + Regular Cold Coffee",
+      "basePrice": 170,
+      "variants": [],
+      "originalPrice": 200,
+      "offerPrice": 170,
+      "components": [
+        "Cheese Pizza (8 Inch)",
+        "Regular Cold Coffee"
+      ],
+      "image": "/assets/images/posters/burger-combos.webp",
+      "available": true,
+      "displayOrder": 145,
+      "sourcePage": 16,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 15,
+      "calculatedSaving": 30,
+      "calculatedDiscountPercent": 15.0,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        16
+      ],
+      "ownerReviewFlags": [
+        "Cheese Pizza has no independently listed standalone price."
+      ]
+    },
+    {
+      "id": "meal-combos-4",
+      "name": "Chicken Crispy Pizza Combo",
+      "category": "meal-combos",
+      "subcategory": "Combo 4",
+      "dietary": "non-veg",
+      "description": "Chicken Crispy Pizza (8 Inch) + Classic Mojito",
+      "basePrice": 260,
+      "variants": [],
+      "originalPrice": 300,
+      "offerPrice": 260,
+      "components": [
+        "Chicken Crispy Pizza (8 Inch)",
+        "Classic Mojito"
+      ],
+      "image": "/assets/images/posters/burger-combos.webp",
+      "available": true,
+      "displayOrder": 146,
+      "sourcePage": 16,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 13,
+      "calculatedSaving": 40,
+      "calculatedDiscountPercent": 13.33,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        16
+      ],
+      "ownerReviewFlags": [
+        "Chicken Crispy Pizza has no independently listed standalone price."
+      ]
+    },
+    {
+      "id": "meal-combos-5",
+      "name": "Grill Cheese Sandwich Combo",
+      "category": "meal-combos",
+      "subcategory": "Combo 5",
+      "dietary": "veg",
+      "description": "Grill Cheese Sandwich + Thick Cold Coffee",
+      "basePrice": 155,
+      "variants": [],
+      "originalPrice": 180,
+      "offerPrice": 155,
+      "components": [
+        "Grill Cheese Sandwich",
+        "Thick Cold Coffee"
+      ],
+      "image": "/assets/images/posters/burger-combos.webp",
+      "available": true,
+      "displayOrder": 147,
+      "sourcePage": 16,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 14,
+      "calculatedSaving": 25,
+      "calculatedDiscountPercent": 13.89,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        16
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 180 differs from standalone total 150; printed offer 155 exceeds that total."
+      ]
+    },
+    {
+      "id": "meal-combos-6",
+      "name": "Chicken Wrap Combo",
+      "category": "meal-combos",
+      "subcategory": "Combo 6",
+      "dietary": "non-veg",
+      "description": "Chicken Wrap + Ice Tea",
+      "basePrice": 260,
+      "variants": [],
+      "originalPrice": 300,
+      "offerPrice": 260,
+      "components": [
+        "Chicken Wrap",
+        "Ice Tea"
+      ],
+      "image": "/assets/images/posters/burger-combos.webp",
+      "available": true,
+      "displayOrder": 148,
+      "sourcePage": 16,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 13,
+      "calculatedSaving": 40,
+      "calculatedDiscountPercent": 13.33,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        16
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 300 differs from standalone total 200; printed offer 260 exceeds that total."
+      ]
+    },
+    {
+      "id": "beverage-combos-b1",
+      "name": "Cheese Garlic Bread + Thick Cold Coffee",
+      "category": "beverage-combos",
+      "subcategory": "Combo B1",
+      "dietary": "veg",
+      "description": "Cheese Garlic Bread + Thick Cold Coffee",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": 160,
+      "offerPrice": 140,
+      "components": [
+        "Cheese Garlic Bread",
+        "Thick Cold Coffee"
+      ],
+      "image": "/assets/images/posters/beverage-combos.webp",
+      "available": true,
+      "displayOrder": 149,
+      "sourcePage": 17,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 12,
+      "calculatedSaving": 20,
+      "calculatedDiscountPercent": 12.5,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        17
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 160 differs from standalone total 150. Advertised 12 percent uses a different rounding direction from B2/B4 at the same exact 12.5 percent."
+      ]
+    },
+    {
+      "id": "beverage-combos-b2",
+      "name": "Grill Cheese Sandwich + Strawberry Shake",
+      "category": "beverage-combos",
+      "subcategory": "Combo B2",
+      "dietary": "veg",
+      "description": "Grill Cheese Sandwich + Strawberry Shake",
+      "basePrice": 175,
+      "variants": [],
+      "originalPrice": 200,
+      "offerPrice": 175,
+      "components": [
+        "Grill Cheese Sandwich",
+        "Strawberry Shake"
+      ],
+      "image": "/assets/images/posters/beverage-combos.webp",
+      "available": true,
+      "displayOrder": 150,
+      "sourcePage": 17,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 13,
+      "calculatedSaving": 25,
+      "calculatedDiscountPercent": 12.5,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        17
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 200 differs from standalone total 180."
+      ]
+    },
+    {
+      "id": "beverage-combos-b3",
+      "name": "Veg Cheese Aloo Tikki Burger + Regular Cold Coffee",
+      "category": "beverage-combos",
+      "subcategory": "Combo B3",
+      "dietary": "veg",
+      "description": "Veg Cheese Aloo Tikki Burger + Regular Cold Coffee",
+      "basePrice": 140,
+      "variants": [],
+      "originalPrice": 160,
+      "offerPrice": 140,
+      "components": [
+        "Veg Cheese Aloo Tikki Burger",
+        "Regular Cold Coffee"
+      ],
+      "image": "/assets/images/posters/beverage-combos.webp",
+      "available": true,
+      "displayOrder": 151,
+      "sourcePage": 17,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 12,
+      "calculatedSaving": 20,
+      "calculatedDiscountPercent": 12.5,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        17
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 160 differs from standalone total 150. Advertised 12 percent uses a different rounding direction from B2/B4 at the same exact 12.5 percent."
+      ]
+    },
+    {
+      "id": "beverage-combos-b4",
+      "name": "Cheese Chilli Toast + Brownie Shake",
+      "category": "beverage-combos",
+      "subcategory": "Combo B4",
+      "dietary": "veg",
+      "description": "Cheese Chilli Toast + Brownie Shake",
+      "basePrice": 175,
+      "variants": [],
+      "originalPrice": 200,
+      "offerPrice": 175,
+      "components": [
+        "Cheese Chilli Toast",
+        "Brownie Shake"
+      ],
+      "image": "/assets/images/posters/beverage-combos.webp",
+      "available": true,
+      "displayOrder": 152,
+      "sourcePage": 17,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 13,
+      "calculatedSaving": 25,
+      "calculatedDiscountPercent": 12.5,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        17
+      ],
+      "ownerReviewFlags": [
+        "Cheese Chilli Toast has no independently listed standalone price."
+      ]
+    },
+    {
+      "id": "beverage-combos-b5",
+      "name": "Cheese Pizza + Classic Mojito",
+      "category": "beverage-combos",
+      "subcategory": "Combo B5",
+      "dietary": "veg",
+      "description": "Cheese Pizza + Classic Mojito",
+      "basePrice": 200,
+      "variants": [],
+      "originalPrice": 230,
+      "offerPrice": 200,
+      "components": [
+        "Cheese Pizza",
+        "Classic Mojito"
+      ],
+      "image": "/assets/images/posters/beverage-combos.webp",
+      "available": true,
+      "displayOrder": 153,
+      "sourcePage": 17,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 12,
+      "calculatedSaving": 30,
+      "calculatedDiscountPercent": 13.04,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        17
+      ],
+      "ownerReviewFlags": [
+        "Printed 230 to 200 is a 13.04 percent reduction, while poster advertises 12 percent. Cheese Pizza has no independently listed standalone price."
+      ]
+    },
+    {
+      "id": "beverage-combos-b6",
+      "name": "Veg Wrap + Regular Cold Coffee",
+      "category": "beverage-combos",
+      "subcategory": "Combo B6",
+      "dietary": "veg",
+      "description": "Veg Wrap + Regular Cold Coffee",
+      "basePrice": 130,
+      "variants": [],
+      "originalPrice": 150,
+      "offerPrice": 130,
+      "components": [
+        "Veg Wrap",
+        "Regular Cold Coffee"
+      ],
+      "image": "/assets/images/posters/beverage-combos.webp",
+      "available": true,
+      "displayOrder": 154,
+      "sourcePage": 17,
+      "verificationStatus": "source-verified-offer-review-pending",
+      "advertisedDiscountPercent": 13,
+      "calculatedSaving": 20,
+      "calculatedDiscountPercent": 13.33,
+      "portionLabelsConfirmed": true,
+      "sourcePages": [
+        17
+      ],
+      "ownerReviewFlags": [
+        "Printed regular price 150 differs from standalone total 140; overlaps breakfast Combo 3."
+      ]
+    }
+  ],
+  "sourcePages": [
+    {
+      "page": 1,
+      "content": "Business / contact cover",
+      "uniqueRecords": 0
+    },
+    {
+      "page": 2,
+      "content": "Cold Coffee",
+      "uniqueRecords": 5
+    },
+    {
+      "page": 3,
+      "content": "Signature Thick Shakes",
+      "uniqueRecords": 5
+    },
+    {
+      "page": 4,
+      "content": "Exact repeated Signature Thick Shakes page",
+      "uniqueRecords": 0
+    },
+    {
+      "page": 5,
+      "content": "Beverages and Extras",
+      "uniqueRecords": 6
+    },
+    {
+      "page": 6,
+      "content": "Grill Sandwich",
+      "uniqueRecords": 19
+    },
+    {
+      "page": 7,
+      "content": "Garlic Bread",
+      "uniqueRecords": 5
+    },
+    {
+      "page": 8,
+      "content": "Wraps and Mocktails",
+      "uniqueRecords": 14
+    },
+    {
+      "page": 9,
+      "content": "Maggies and Burgers",
+      "uniqueRecords": 15
+    },
+    {
+      "page": 10,
+      "content": "Pav Bhaji & More",
+      "uniqueRecords": 10
+    },
+    {
+      "page": 11,
+      "content": "Breakfast & Tea-Time Combos",
+      "uniqueRecords": 6
+    },
+    {
+      "page": 12,
+      "content": "Veg Rice & Noodles",
+      "uniqueRecords": 20
+    },
+    {
+      "page": 13,
+      "content": "Non-Veg Rice & Noodles",
+      "uniqueRecords": 20
+    },
+    {
+      "page": 14,
+      "content": "Veg Starters and Soup",
+      "uniqueRecords": 12
+    },
+    {
+      "page": 15,
+      "content": "Biryani including two 1 KG orders",
+      "uniqueRecords": 5
+    },
+    {
+      "page": 16,
+      "content": "Burger, Pizza & Sandwich Combos",
+      "uniqueRecords": 6
+    },
+    {
+      "page": 17,
+      "content": "Cafe Favourites & Beverage Combos",
+      "uniqueRecords": 6
+    }
+  ]
+}

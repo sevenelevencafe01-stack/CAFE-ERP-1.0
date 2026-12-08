@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  /* 7/11 Café Official Centralized Brand Design Tokens (Phase 003) */
+  --color-espresso: #321508;
+  --color-espresso-dark: #240E05;
+  --color-coffee: #652900;
+  --color-coffee-hover: #4E1F00;
+  --color-copper: #A65B26;
+  --color-caramel: #D99A58;
+  --color-warm-beige: #F5DCC0;
+  --color-ivory-cream: #FFF5E9;
+  --color-surface-white: #FFFFFF;
+  --color-text-primary: #321508;
+  --color-text-secondary: #795548;
+  --color-border-brand: #E7CEB5;
+  --color-border-strong: #C89B6E;
+
+  /* Official Semantic Colors (Never Replaced by Brand Brown) */
+  --color-semantic-success: #166534;
+  --color-semantic-warning: #B45309;
+  --color-semantic-error: #B91C1C;
+  --color-semantic-info: #1D4ED8;
+
+  /* Backward-compatible Tailwind theme aliases */
+  --color-espresso-950: #240E05;
+  --color-espresso-900: #321508;
+  --color-espresso-800: #421C0B;
+  --color-espresso-700: #52220A;
+  --color-caramel-700: #4E1F00;
+  --color-caramel-600: #652900;
+  --color-caramel-500: #7D3609;
+  --color-caramel-400: #A65B26;
+  --color-caramel-300: #D99A58;
+  --color-gold-cta-start: #F9E6C4;
+  --color-gold-cta-end: #E6B773;
+  --color-gold-display: #F2C98A;
+  --color-burgundy-offer: #B91C1C;
+  --color-parchment: #FFF5E9;
+  --color-parchment-soft: #FFF9F2;
+  --color-cream-card: #FFFFFF;
+  --color-tile-warm: #F5DCC0;
+  --color-sand-border: #E7CEB5;
+  --color-ink-espresso: #321508;
+  --color-ink-mocha: #795548;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "DM Sans", Inter, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --brand-espresso: #321508;
+  --brand-coffee: #652900;
+  --brand-copper: #A65B26;
+  --brand-caramel: #D99A58;
+  --brand-beige: #F5DCC0;
+  --brand-cream: #FFF5E9;
+  --brand-white: #FFFFFF;
+  --text-primary: #321508;
+  --text-secondary: #795548;
+  --border-subtle: #E7CEB5;
+  --semantic-success: #166534;
+  --semantic-warning: #B45309;
+  --semantic-error: #B91C1C;
+  --semantic-info: #1D4ED8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--brand-cream);
+    color: var(--text-primary);
+  }
+
+  body {
+    background-color: var(--brand-cream);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* WCAG 2.2 AA Visible Keyboard Focus Ring */
+  :focus-visible {
+    outline: 2px solid var(--brand-coffee);
+    outline-offset: 2px;
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Accessible Reduced-Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Primary Caramel-Cream CTA on Dark Espresso Chrome */
+.btn-cream-gold {
+  background: linear-gradient(180deg, #F9E6C4 0%, #D99A58 100%);
+  color: #321508;
+  border: 1px solid #C88B49;
+  box-shadow: 0 2px 8px -2px rgba(50, 21, 8, 0.25);
+}
+.btn-cream-gold:hover:not(:disabled) {
+  background: linear-gradient(180deg, #FDF0D8 0%, #E3AA6B 100%);
+}
+
+/* Deep Espresso Chrome for Navigation, Sidebar & Footer */
+.espresso-chrome {
+  background-color: #321508;
+  background-image: linear-gradient(180deg, #321508 0%, #3E1A0A 60%, #2A1106 100%);
+}
+
+/* Single-Elevation Clean Card Surface (White + Hairline Border) */
+.cafe-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7CEB5;
+  box-shadow: 0 4px 16px -8px rgba(50, 21, 8, 0.1);
+}
+
+/* KDS Chevron Lane Header */
+.kds-chevron {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%);
+}
+
+/* Clean Horizontal Rail Scrollbar Hiding */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Print Optimization for KOT, Customer Bills & Financial Reports */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .cafe-card {
+    box-shadow: none !important;
+    border-color: #D4D4D4 !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "7/11 Café Digital ERP 1.0",
+  "description": "Seven Eleven Café & Chinese static website import, source-code audit, and Digital ERP 1.0 foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
